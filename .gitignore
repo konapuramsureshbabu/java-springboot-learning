@@ -1,0 +1,49 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java
+*.class
+*.log
+
+# Spring Boot
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+
+# Maven
+pom.xml.versionsBackup
+pom.xml.releaseBackup
+release.properties
+dependency-reduced-pom.xml
+
+# Gradle (if used)
+build/
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Environment-specific files
+*.env
+.env.*
+application*.yml
+application*.properties
+
+# Dependency directories
+/lib/
+/out/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Testing
+/test-output/
